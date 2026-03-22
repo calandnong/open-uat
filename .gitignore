@@ -1,0 +1,8 @@
+# 忽略 feature-docs 和 code-rag 下的所有内容，但保留文件夹本身
+feature-docs/*
+!feature-docs/.gitkeep
+
+code-rag/*
+!code-rag/.gitkeep
+# 如果要保留某些特定文件，可以在这里添加例外规则
+# 例如：!code-rag/README.md
