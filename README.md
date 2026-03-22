@@ -1,6 +1,12 @@
-# OpenUAT
-
-> AI 视觉驱动 UI 自动化测试平台
+<p align="center">
+  <h1 align="center">OpenUAT</h1>
+  <p align="center">AI 视觉驱动 UI 自动化测试平台</p>
+  <p align="center">
+    <a href="https://github.com/calandnong/open-uat"><img src="https://img.shields.io/badge/GitHub-calandnong%2Fopen--uat-blue?logo=github" alt="GitHub"></a>
+    <a href="https://github.com/calandnong/open-uat/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License"></a>
+    <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"></a>
+  </p>
+</p>
 
 OpenUAT 是一个开源的移动端 UI 自动化测试平台，致力于通过 AI 视觉理解能力，让自动化测试编写更简单、维护更轻松、执行更高效。
 
